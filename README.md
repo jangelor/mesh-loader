@@ -102,3 +102,7 @@ There are three patches:
 ## Alternatives
 - [Launcher](https://github.com/bmorcelli/Launcher): An option for devices with an SD card. May be possible to make it work from flash like `Mesh Loader` does, but I am not sure.
 - [lunarcore](https://github.com/STCisGOOD/lunarcore): Custom firmware to run Meshcore, Meshtastic, and Retuculum.
+
+## Heltec V4 Outbox v0.5.6 Alpha 4
+
+Experimental standalone companion with DM and group message recovery. Hardware testing pending. See [build instructions](experiments/heltec-v4-outbox-alpha4-standalone/README.md).

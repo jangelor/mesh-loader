@@ -1,0 +1,19 @@
+Outbox native tests PASS
+Outbox native tests PASS
+Alpha 2 manual retry cap, activity, receipts, heartbeat tests PASS
+Alpha3 gesture, signal, strict path and group queue tests PASS
+Alpha 2 installer anchor fixtures PASS (missing anchor, backup, idempotent rebuild)
+Alpha 3 installer synthetic anchors PASS (failure leaves unchanged, backup, menu remap, idempotent rebuild)
+Alpha 4 installer PASS: dry run, mismatch guard, backups, menu safety, GPS gates, rebuild
+Host logic and installer fixtures passed; no target firmware build performed.
+Donor group default OFF; copied target will use released group-ON header
+Standalone base: /tmp/tmpyuw9hapz/heltec 
+Alpha 4 donor: /tmp/tmpyuw9hapz/fake 
+Isolated source: /tmp/tmpyuw9hapz/output
+Donor group default OFF; copied target will use released group-ON header
+Standalone base: /tmp/tmpyuw9hapz/heltec 
+Alpha 4 donor: /tmp/tmpyuw9hapz/fake 
+Isolated source: /tmp/tmpyuw9hapz/gps
+Donor group default OFF; copied target will use released group-ON header
+Donor group default OFF; copied target will use released group-ON header
+Port fixture tests PASS: isolated overlay, donor/base unchanged, group default, optional GPS, collision protection, source hash guard, merged-image format guard.

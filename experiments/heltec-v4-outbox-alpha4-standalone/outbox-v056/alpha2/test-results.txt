@@ -1,0 +1,4 @@
+Outbox native tests PASS
+Alpha 2 manual retry cap, activity, receipts, heartbeat tests PASS
+Alpha 2 installer anchor fixtures PASS (missing anchor, backup, idempotent rebuild)
+Python and shell syntax checks PASS

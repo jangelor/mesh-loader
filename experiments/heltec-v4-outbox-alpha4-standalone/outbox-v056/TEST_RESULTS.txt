@@ -1,0 +1,10 @@
+Outbox native tests PASS
+Outbox native tests PASS
+Alpha 2 manual retry cap, activity, receipts, heartbeat tests PASS
+Alpha3 gesture, signal, strict path and group queue tests PASS
+Alpha 2 installer anchor fixtures PASS (missing anchor, backup, idempotent rebuild)
+Alpha 3 installer synthetic anchors PASS (failure leaves unchanged, backup, menu remap, idempotent rebuild)
+Alpha 4 installer PASS: dry run, mismatch guard, backups, menu safety, GPS gates, rebuild
+Host logic and installer fixtures passed; no target firmware build performed.
+
+Group default sync: exact old header, idempotence and mismatch guard PASS

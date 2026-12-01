@@ -1,0 +1,7 @@
+Alpha 4 installer PASS: dry run, mismatch guard, backups, menu safety, GPS gates, rebuild
+Alpha3 gesture, signal, strict path and group queue tests PASS
+Alpha 2 manual retry cap, activity, receipts, heartbeat tests PASS
+Outbox native tests PASS
+Alpha 3 installer synthetic anchors PASS (failure leaves unchanged, backup, menu remap, idempotent rebuild)
+Shell syntax check PASS
+PlatformIO target compile NOT RUN; no embedded toolchain/source snapshot in container.
